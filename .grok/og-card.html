@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="fonts.css" />
+  <style>
+    html, body {
+      margin: 0;
+      width: 1200px;
+      height: 630px;
+      overflow: hidden;
+      background: #07110c;
+      color: #3ee87a;
+    }
+    .stage {
+      position: relative;
+      width: 1200px;
+      height: 630px;
+      background:
+        radial-gradient(ellipse 520px 340px at 50% 58%, rgba(62, 232, 122, 0.14), transparent 68%),
+        linear-gradient(to right, rgba(62, 232, 122, 0.07) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(62, 232, 122, 0.07) 1px, transparent 1px),
+        #07110c;
+      background-size: auto, 40px 40px, 40px 40px, auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 22px;
+    }
+    .stage::after {
+      content: "";
+      position: absolute;
+      inset: 22px;
+      border: 1px solid #234232;
+      pointer-events: none;
+    }
+    .lockup {
+      text-align: center;
+      font-family: "Rajdhani", "Liberation Sans Narrow", sans-serif;
+      font-weight: 700;
+      line-height: 0.9;
+      color: #3ee87a;
+      text-shadow: 0 0 22px rgba(62, 232, 122, 0.38);
+      letter-spacing: 0.11em;
+    }
+    .l1 { font-size: 100px; }
+    .l2 {
+      margin-top: 6px;
+      font-size: 76px;
+      letter-spacing: 0.1em;
+      color: #e8f6ea;
+      text-shadow: 0 0 16px rgba(232, 246, 234, 0.18);
+    }
+    .badge { width: 214px; height: 214px; filter: drop-shadow(0 0 14px rgba(62, 232, 122, 0.28)); }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <div class="lockup" id="lockup">
+      <div class="l1">RASTREADORES</div>
+      <div class="l2">DOS ENCANADORES</div>
+    </div>
+    <svg class="badge" viewBox="0 0 200 200" aria-hidden="true">
+      <circle cx="100" cy="100" r="97" fill="#121412" />
+      <circle cx="100" cy="100" r="90" fill="#050806" stroke="#1c241e" stroke-width="3" />
+      <circle cx="100" cy="100" r="74" fill="none" stroke="#3ee87a" stroke-width="1.6" opacity="0.38" />
+      <circle cx="100" cy="100" r="50" fill="none" stroke="#3ee87a" stroke-width="1.7" opacity="0.72" />
+      <circle cx="100" cy="100" r="26" fill="none" stroke="#3ee87a" stroke-width="1.8" />
+      <path d="M100 16 V184 M16 100 H184" stroke="#3ee87a" stroke-width="0.7" opacity="0.2" />
+      <g transform="translate(100 100) rotate(-42)">
+        <polygon points="0,-72 7,-46 -7,-46" fill="#3ee87a" />
+        <rect x="-2.2" y="-46" width="4.4" height="46" fill="#3ee87a" />
+      </g>
+      <circle cx="100" cy="100" r="4.2" fill="#07110c" stroke="#3ee87a" stroke-width="1.6" />
+      <circle cx="137" cy="36" r="4.2" fill="#ff4d5e" />
+    </svg>
+  </div>
+</body>
+</html>

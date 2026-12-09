@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Rastreadores dos Encanadores",
+      "hasCanvas": true,
+      "bodyTextLen": 1027,
+      "bodyTextHash": "5d789bb3952171b907a4a8d5d421b9e1b38d37db19cbb8c90953d49470fdc4be",
+      "bodyTextPrefix": "CORPO DE ENCANADORES · TELEMETRIA Rastreadores dos Encanadores C",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Rastreadores dos Encanadores",
+      "hasCanvas": true,
+      "bodyTextLen": 1027,
+      "bodyTextHash": "edf7089e94e22ee221bf9edc7ccc5adb58aadff030a478bb4a6c3d054b732793",
+      "bodyTextPrefix": "CORPO DE ENCANADORES · TELEMETRIA Rastreadores dos Encanadores C",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
